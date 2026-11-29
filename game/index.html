@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topple Yard — Physics Sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="toolbar">
+    <div class="brand">🧱 Topple Yard</div>
+    <div class="tools" role="toolbar" aria-label="Build tools">
+      <button data-tool="beam" title="Wood Beam (1)">🪵 Beam</button>
+      <button data-tool="block" title="Block (2)">⬛ Block</button>
+      <button data-tool="ball" title="Bouncy Ball (3)">🔴 Ball</button>
+      <button data-tool="wheel" title="Wheel (4)">⚙️ Wheel</button>
+      <button data-tool="spring" title="Spring (5)">〰️ Spring</button>
+      <button data-tool="rope" title="Rope (6)">🪢 Rope</button>
+      <button data-tool="wreck" title="Wrecking Ball (7)">🏗️ Wreck</button>
+      <button data-tool="bomb" title="Boom Barrel (8)">💥 Bomb</button>
+      <button data-tool="erase" title="Eraser (9)">🧽 Erase</button>
+    </div>
+    <div class="modes" role="group" aria-label="Challenge">
+      <button data-mode="free" class="active">Free Play</button>
+      <button data-mode="knockdown">Knockdown</button>
+      <button data-mode="bridge">Bridge</button>
+      <button data-mode="egg">Protect the Egg</button>
+    </div>
+  </header>
+  <main>
+    <canvas id="game" width="1280" height="720"></canvas>
+  </main>
+  <footer id="bar">
+    <span id="hint">Beam — Drag to size a beam</span>
+    <span class="spacer"></span>
+    <button id="launchBtn" title="Arm a launch ball (Knockdown)">🎯 Launch Ball</button>
+    <button id="rollBtn" title="Roll the cart (Bridge)">🛒 Roll Cart</button>
+    <button id="dropBtn" title="Drop the wrecking ball (Egg)">⬇️ Drop the Ball</button>
+    <button id="bombBtn" title="Detonate a boom barrel">💥 Detonate</button>
+    <button id="glueBtn" title="Weld new parts to what they touch">Glue: Off</button>
+    <button id="gravityBtn" title="Cycle gravity (G)">Gravity: Earth</button>
+    <label>Wind <input id="windRange" type="range" min="-400" max="400" step="20" value="0"> <span id="windLabel">0</span></label>
+    <button id="pauseBtn" title="Pause (Space)">⏸ Pause</button>
+    <button id="clearBtn" title="Clear the yard (C)">🧹 Clear</button>
+    <button id="resetBtn" title="Reset the challenge (R)">↺ Reset</button>
+    <button id="muteBtn" title="Mute (M)">Sound: On</button>
+  </footer>
+  <p id="help">Drag parts to move them · drag on empty ground to size a beam · click two bodies with Spring or Rope to link them · keys 1–9 tools, Space pause, G gravity, C clear, R reset</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

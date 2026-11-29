@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #22303f; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+#app { width: 1280px; margin: 0 auto; color: #eef3f7; }
+#toolbar {
+  display: flex; align-items: center; gap: 14px;
+  padding: 10px 12px; background: #2c3e50; flex-wrap: wrap;
+}
+.brand { font-size: 22px; font-weight: 800; letter-spacing: 0.5px; white-space: nowrap; }
+.tools, .modes { display: flex; gap: 6px; flex-wrap: wrap; }
+button {
+  background: #3d5a76; color: #fff; border: 1px solid #54708c;
+  border-radius: 8px; padding: 7px 11px; font-size: 14px; cursor: pointer;
+}
+button:hover { background: #4a6b86; }
+button.active { background: #f4b400; color: #222; border-color: #f4b400; font-weight: 700; }
+.modes button { background: #33505f; }
+.modes button.active { background: #2ecc71; border-color: #2ecc71; color: #08230f; }
+main { line-height: 0; }
+#game { width: 1280px; height: 720px; display: block; background: #7ec3ee; touch-action: none; cursor: crosshair; }
+#bar {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 9px 12px; background: #2c3e50; font-size: 14px;
+}
+#hint { color: #ffd968; font-weight: 600; }
+.spacer { flex: 1; }
+#bar label { display: flex; align-items: center; gap: 6px; }
+#bar input[type="range"] { width: 110px; }
+#help { margin: 8px 12px 14px; font-size: 13px; color: #9fb4c6; line-height: 1.5; }
